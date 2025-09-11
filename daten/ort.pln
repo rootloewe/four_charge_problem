@@ -1,0 +1,11 @@
+set title "Teilchenbewegung"
+set term pngcairo
+set output "daten/ort.png"
+set xlabel "x/cm"
+set ylabel "y/cm"
+set zlabel "z/cm  "
+set grid
+splot "daten/Ort_1" title "Elektron 1",\
+      "daten/Ort_2" title "Elektron 2",\
+      "daten/Ort_3" title "Elektron 3",\
+      "daten/Ort_4" title "Positron 4"

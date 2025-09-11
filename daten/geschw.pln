@@ -1,0 +1,11 @@
+set title "Teilchengeschwindigkeit"
+set term pngcairo
+set output "daten/geschw.png"
+set xlabel "Anzahl der Zyklen"
+set ylabel "||g||/cm/s"
+set grid
+#set key left top
+plot "daten/Geschwindigkeit_1" title "Elektron 1",\
+     "daten/Geschwindigkeit_2" title "Elektron 2",\
+     "daten/Geschwindigkeit_3" title "Elektron 3",\
+     "daten/Geschwindigkeit_4" title "Positron 4"

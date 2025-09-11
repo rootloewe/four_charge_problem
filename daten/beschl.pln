@@ -1,0 +1,11 @@
+set title "Teilchenbeschleunigung"
+set term pngcairo
+set output "daten/beschl.png"
+set xlabel "Anzahl der Zyklen"
+set ylabel "||b||/cm/s^2"
+set grid
+#set key left top
+plot "daten/Beschleunigung_1" title "Elektron 1",\
+     "daten/Beschleunigung_2" title "Elektron 2",\
+     "daten/Beschleunigung_3" title "Elektron 3",\
+     "daten/Beschleunigung_4" title "Positron 4"
